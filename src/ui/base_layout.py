@@ -44,9 +44,9 @@ def style_base_layout():
         @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
         /* Hide Top Bar of streamlit */
 
-            #MainMenu, footer, header {
-                visibility: hidden;
-            }
+            ##MainMenu, footer, header {
+            #    visibility: hidden;
+            #}
 
             .block-container {
                 padding-top:1.5rem !important;    
@@ -65,7 +65,7 @@ def style_base_layout():
                 font-size: 2rem !important;
                 line-height:1.1 1important;
                 margin-bottom:0rem !important;
-                color: #E0E3FF;
+                color: #31333F !important;
             }           
 
             h3, h4, p {

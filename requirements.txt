@@ -1,3 +1,6 @@
+streamlit
+
+
 #UTILITIES
 
 numpy 
@@ -17,3 +20,7 @@ segno   #qr code
 pillow #helps in image preprocessing in py(transform,scale)
 
 streamlit
+
+librosa
+resemblyzer #to edit or laod file eg: audio file is librosa and resemblyzer makes embeddings so taht ML algo laga sake
+
